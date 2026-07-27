@@ -1,7 +1,7 @@
 URL Shortener API
 A serverless URL shortening service built on Cloudflare Workers, using Cloudflare D1 as the database. Given a long URL, it generates a short code and redirects visitors from the short link to the original destination.
-Live Demo
-[Add your deployed URL here once you run `npm run deploy`]
+Demo
+This project runs locally via Wrangler's dev server and is deploy-ready for Cloudflare's global network. See the Setup and Deployment sections below to run it yourself in under 5 minutes.
 Architecture
 ```
 Client → Cloudflare Worker (edge compute) → Cloudflare D1 (SQL database)
@@ -56,12 +56,13 @@ Deployment
 ```bash
 npm run deploy
 ```
-This deploys the Worker to Cloudflare's global network and applies the D1 schema to the production database.
+This deploys the Worker to Cloudflare's global network and applies the D1 schema to the production database. Requires a verified Cloudflare account email.
 What I Learned
 How serverless edge computing differs from traditional server-based deployment
 Designing a simple REST API with request routing based on HTTP method and path
 Working with a serverless SQL database (D1) and writing schema migrations
 Using Wrangler CLI for local development and cloud deployment
+Debugging real-world issues such as accidental git repository scope and Cloudflare account verification requirements
 Future Improvements
 Add custom short code input (let users choose their own alias)
 Add click analytics (track how many times each short URL is visited)
